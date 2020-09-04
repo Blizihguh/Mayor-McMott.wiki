@@ -1,0 +1,1 @@
+Welcome to the Mayor McMott wiki! This wiki exists to explain the various commands that each game has, as well as the basic concept of the game. For more information, check the individual game pages in the sidebar.

@@ -5,7 +5,7 @@ For a complete listing of the rules of Tic-Tac-Toe, see [the Wikipedia article o
 # Tic-Tac-Toe Commands
 
 ## !start/!vc
-Syntax: !start <@player_X> <@player_O>
+Syntax: !start tictactoe <@player_X> <@player_O>
 * The first mentioned player will play X, the second will play O.
 
 ## !move

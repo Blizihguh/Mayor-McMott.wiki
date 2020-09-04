@@ -4,7 +4,7 @@ For a complete listing of the rules for Werewords, see [the official rules, from
 
 # Werewords Commands
 ## !start/!vc
-Syntax: !start <difficulty> <role_list> <@player_1> <@player_2> ... <@player_n>
+Syntax: !start werewords <difficulty> <role_list> <@player_1> <@player_2> ... <@player_n>
 * <difficulty> can be one of "supereasy", "easy", "medium", "hard", or "ridiculous". If you don't know where to begin, start with medium or hard, and try to avoid picking any noun that's a concept/idea and not an actual object (eg: pick "tea kettle", not "socialism").
 * <role_list> can be one of "WS", "WWS", "WSF", or "WWSF". Each W corresponds to a Werewolf, each S to a Seer, and each F to a Fortune Teller; any additional players will be regular Townies.
 * After selecting difficulty and role_list, simply @ every player who will be playing. The Mayor role will be assigned to the author of the message; don't forget to @ yourself when sending the command, or you won't get a role!

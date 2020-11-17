@@ -10,7 +10,7 @@ Also note that the official rules say to hold a plurality vote after a few minut
 
 ## !start/!vc
 Syntax: !start chameleon <optional: card> <@player_1> <@player_2> ... <@player_n>
-* <card> can be either "vanilla", to get a random card from the official game, or "custom", to get a random unofficial card (of which there are many). Alternatively, if you want to play a specific card, you can specify it here (for instance, to play the card Kentucky Derby Winners, you can use the command !start chameleon Kentucky_Derby_Winners).
+* \<card> can be either "vanilla", to get a random card from the official game, or "custom", to get a random unofficial card (of which there are many). Alternatively, if you want to play a specific card, you can specify it here (for instance, to play the card Kentucky Derby Winners, you can use the command !start chameleon Kentucky_Derby_Winners).
 * Because Chameleon is a very simple game, this is the only command. It picks a card and word, then sends the necessary information to each player. Unlike most Mayor McMott games, Chameleon has no ingame commands and does not have any internal game state that the bot keeps track of.
 
 # Examples of Play

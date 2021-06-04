@@ -22,7 +22,7 @@ Syntax: !objection
 Syntax: !wordlists
 * Sends the list of valid word lists (see !start above).
 
-## !end
+## !quit/!end
 Syntax: !end
 * Exits the game.
 

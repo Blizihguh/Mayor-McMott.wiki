@@ -12,7 +12,7 @@ Syntax: !quit
 * Ends the game.
 
 ## (Non-Spymaster only) !pick 
-Syntax: !pick <word>
+Syntax: !pick \<word>
 * After a clue has been given, pick a word that you think is your color.
 * If you are right, the round will continue (unless you're out of guesses); if you're wrong, the round will instantly end, passing play onto the other team.
 
@@ -25,6 +25,6 @@ Syntax: !status
 * The bot will send you an updated status message, removing any words that have been flipped over.
 
 ## (Spymaster only) (DM only) !clue
-Syntax: !clue <number> <clue>
-* <number> can be any number from 0-25, or "unlimited". Giving 0 or unlimited will give your team unlimited guesses; 0 means "don't pick a word that has to do with this clue," whereas unlimited means "pick some number of words that have to do with this clue." A number from 1-25 will give your team that number of guesses, plus one.
-* <clue> can be any string, including spaces. (Your clue is supposed to be only one word, but this is flexible, particularly for compound words, proper names, etc. For instance, giving "The United States Postal Service" would probably be fine, even though it's technically five words. At any rate, it's a game and you can choose to make up whatever rules for clues you want. Mayor McMott is a mayor, not a cop!)
+Syntax: !clue \<number> \<clue>
+* \<number> can be any number from 0-25, or "unlimited". Giving 0 or unlimited will give your team unlimited guesses; 0 means "don't pick a word that has to do with this clue," whereas unlimited means "pick some number of words that have to do with this clue." A number from 1-25 will give your team that number of guesses, plus one.
+* \<clue> can be any string, including spaces. (Your clue is supposed to be only one word, but this is flexible, particularly for compound words, proper names, etc. For instance, giving "The United States Postal Service" would probably be fine, even though it's technically five words. At any rate, it's a game and you can choose to make up whatever rules for clues you want. Mayor McMott is a mayor, not a cop!)

@@ -15,6 +15,10 @@ Trivia: When playing with a physical deck of cards, the Jester is typically repr
 Syntax: !start Asshole <@player_1> <@player_2> ... <@player_n>
 * The Asshole Game has no arguments or optional parameters on startup.
 
+## !quit
+Syntax: !quit
+* Ends the game.
+
 # Asshole Game Reactions
 
 ## :zero:/:one:/:two:/:three:/:four:

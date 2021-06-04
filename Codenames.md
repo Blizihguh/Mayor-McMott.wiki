@@ -1,4 +1,4 @@
-Codenames is a word game for 4+ players. Players split into two teams, and take one of two roles. Each team has a single Spymaster, who knows all of the team's secret words; the rest of the players see only a grid of 25 words, and have to figure out which of the words belong to them, based on single-word clues given by the Spymaster. Adding a pinch of extra tension is the assassin: one of the 25 words is a deadly assassin, and if either team picks this word, they'll instantly lose!
+Codenames is a classic word game for 4+ players. Players split into two teams, and take one of two roles. Each team has a single Spymaster, who knows all of the team's secret words; the rest of the players see only a grid of 25 words, and have to figure out which of the words belong to them, based on single-word clues given by the Spymaster. Adding a pinch of extra tension is the assassin: one of the 25 words is a deadly assassin, and if either team picks this word, they'll instantly lose!
 
 # Codenames Commands
 

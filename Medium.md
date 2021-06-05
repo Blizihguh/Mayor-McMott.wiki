@@ -35,7 +35,7 @@ Syntax: !hand
 * Displays your hand.
 
 ## (DM only) !pick
-Syntax (choosing a card to play): !pick <1-7>
+Syntax (choosing a card to play): !pick <1-7><br/>
 Syntax (choosing a word to guess): !pick <word>
 * During the card-picking phase, use !pick with the number of the card you'd like to play.
 * During the word-guessing phase, use !pick with the word you'd like to guess to pick that word.

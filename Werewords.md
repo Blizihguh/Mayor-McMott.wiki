@@ -23,7 +23,7 @@ Syntax: !wordlists
 * Sends the list of valid word lists (see !start above).
 
 ## !quit/!end
-Syntax: !end
+Syntax: !quit/!end
 * Exits the game.
 
 ## !tokens

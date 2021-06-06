@@ -18,3 +18,19 @@ Syntax: !pick \<article title>
 ## !quit
 Syntax: !quit
 * Ends the game without revealing an article.
+
+# Examples of Good Articles
+Trickipedia is always a blast, but it gets exponentially better if you find some really good articles ahead of time. Having spent at least a thousand hours playing this game, Mayor McMott has seen some pretty good ones -- feel free to use one of these if your group isn't familiar with them!
+* [Wankard Pooser](https://en.wikipedia.org/wiki/Wankard_Pooser) - 20th century Florida politician and proprietor of Wankard Pooser's Bumblebee – The Paper With A String
+* [Ha-ha](https://en.wikipedia.org/wiki/Ha-ha) - An invisible moat, named for the noise you make when you fall in it
+* [Greasy pole](https://en.wikipedia.org/wiki/Greasy_pole) - A worldwide tradition
+* [Eruv](https://en.wikipedia.org/wiki/Eruv) - An orthodox Jewish loophole made of fishing line
+* [Don't Change Color Kitty](https://en.wikipedia.org/wiki/Long-time_nuclear_waste_warning_messages) - One of a plethora of wacky proposals to keep humans away from nuclear waste
+* [Blinkenlights](https://en.wikipedia.org/wiki/Blinkenlights) - ACHTUNG!
+* [Stephen Gough](https://en.wikipedia.org/wiki/Stephen_Gough) - Great Britain's naked rambler
+* [Energy Dome](https://en.wikipedia.org/wiki/Energy_dome) - Devo's greatest contribution to mankind
+* [The Mariko Aoki phenomenon](https://en.wikipedia.org/wiki/Mariko_Aoki_phenomenon) - The phenomenon in which people who enter a bookstore feel the need to defecate
+* [America](https://en.wikipedia.org/wiki/America_(Cattelan)) - A golden toilet
+* [Soapy Smith](https://en.wikipedia.org/wiki/Soapy_Smith) - A wild-west soap conman
+* [24 Hour Psycho](https://en.wikipedia.org/wiki/24_Hour_Psycho) - A leisurely screening of an Alfred Hitchcock classic
+* [Funny words in English](https://en.wikipedia.org/wiki/Inherently_funny_word) - Some words are just funnier than others

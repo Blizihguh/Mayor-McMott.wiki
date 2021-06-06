@@ -33,6 +33,7 @@ Syntax: !preview \<word>
 * The format for !preview is exactly the same as !pick, above. However, instead of actually picking the word, Mayor McMott will instead present you with the chosen word, as it would display to every other player. You can use this to visualize how helpful your word would be for other players, or to make sure you entered it correctly.
 
 # Responding to a Clue
+When someone else has given a clue that uses your letter, you must either flip or choose not to flip, using the corresponding commands.
 
 ## (DM only) !flip
 Syntax: !flip \<letter>
@@ -43,6 +44,7 @@ Syntax: !noflip
 * Alternatively, if you're not sure what your letter is, you can choose not to flip.
 
 # End of Game
+At the end of the game, you must use the !flip command to try to spell a word.
 
 ## !flip
 Syntax: !flip \<guess>

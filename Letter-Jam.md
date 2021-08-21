@@ -3,15 +3,15 @@ Letter Jam is a cooperative word game for 2-6 players (although Mayor McMott can
 # Letter Jam Commands
 
 ## !start/!vc
-Syntax: !start letterjam \<optional: pick>
-* If you give the optional argument "pick", then at the start of the game, each player will pick a word for another player to unscramble. Without this option, the words will be chosen at random by Mayor McMott.
+Syntax: !start letterjam \<optional: auto>
+* If you do NOT give the optional argument "auto", then at the start of the game, each player will pick a word for another player to unscramble. With the auto option, the words will be chosen at random by Mayor McMott.
 
 ## !quit
 Syntax: !quit
 * Exits the game.
 
 # Start of Game
-If the "pick" argument was given when starting the game, pick a word for another player using !pick.
+If the "auto" argument was not given when starting the game, pick a word for another player using !pick.
 
 ## (DM only) !pick
 Syntax: !pick \<word>

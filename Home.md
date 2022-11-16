@@ -39,17 +39,19 @@ Syntax: !hiddenharry <@person_1> <@person_2> ... <@person_n>
 ## !reload
 Syntax: !reload all / !reload <name_of_game>
 * Reload the plugin file for the chosen game. Alternatively, you can reload every game. Reloading a game will cause all running instances of that game to be exited.
-* Note: anyone can run this command!
+* Note: by default, anyone can run this command! If you want to limit it to specific user(s), set their ids for DEBUG_ALLOWED_USERS in MayorMcMott.lua
 
 ## !debug
 Syntax: !debug
 * Runs whatever code is present in Debug.lua
-* Note: anyone can run this command!
+* Note: by default, anyone can run this command! If you want to limit it to specific user(s), set their ids for DEBUG_ALLOWED_USERS in MayorMcMott.lua
 
 ## !setchannel
 Syntax: !setchannel <channel_id>
 * Sets the channel used by !echo
+* Note: by default, anyone can run this command! If you want to limit it to specific user(s), set their ids for ECHO_ALLOWED_USERS in MayorMcMott.lua
 
 ## !echo
 Syntax: !echo <message>
 * Posts the message in the channel specified by !setchannel
+* Note: by default, anyone can run this command! If you want to limit it to specific user(s), set their ids for ECHO_ALLOWED_USERS in MayorMcMott.lua
